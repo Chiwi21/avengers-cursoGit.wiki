@@ -3,3 +3,5 @@
 Hola Mundo
 
 [Home](Home)
+
+[Clase](Clase)
